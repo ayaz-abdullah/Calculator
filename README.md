@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="Color-Changer" src="https://github.com/ayaz-abdullah/Calculator.png" />
+<img width="1279" height="719" alt="Calculator" src="https://github.com/ayaz-abdullah/calculator.png" />
 
 # 🧮 Calculator
 
