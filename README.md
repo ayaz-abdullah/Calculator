@@ -1,4 +1,5 @@
-<img width="1279" height="719" alt="calculator" src="https://github.com/ayaz-abdullah/assets/a4212aac-d93b-4e04-8a2a-ed32ea5c3881" />
+<img width="1279" height="719" alt="Color-Changer" src="https://github.com/ayaz-abdullah/Calculator.png" />
+
 # 🧮 Calculator
 
 A simple and responsive calculator built using **HTML**, **CSS**, and **JavaScript**. It performs basic arithmetic operations with a clean and modern user interface.
