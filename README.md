@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="calculator" src="https://github.com/user-attachments/assets/a4212aac-d93b-4e04-8a2a-ed32ea5c3881" />
+<img width="1279" height="719" alt="calculator" src="https://github.com/ayaz-abdullah/assets/a4212aac-d93b-4e04-8a2a-ed32ea5c3881" />
 # 🧮 Calculator
 
 A simple and responsive calculator built using **HTML**, **CSS**, and **JavaScript**. It performs basic arithmetic operations with a clean and modern user interface.
@@ -36,7 +36,7 @@ Calculator/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/ayaz300/calculator.git
+git clone https://github.com/ayaz-abdullah/calculator.git
 ```
 
 2. Navigate to the project folder:
@@ -51,7 +51,7 @@ No additional installation or dependencies are required.
 
 ## 📸 Screenshot
 
-https://github.com/ayaz300/Calculator/blob/main/calculator.png
+https://github.com/ayaz-abdullah/Calculator/blob/main/calculator.png
 
 ## 🎯 Future Improvements
 
