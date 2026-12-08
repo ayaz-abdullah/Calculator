@@ -69,4 +69,4 @@ Contributions are welcome! Feel free to fork this repository, make improvements,
 
 **Your Name**
 
-GitHub: https://github.com/ayaz300/
+GitHub: https://github.com/ayaz-abdullah/
